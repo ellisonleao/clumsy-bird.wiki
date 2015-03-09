@@ -1,6 +1,6 @@
 Games
 =====
-- **Clumsy Meow** by [@AtrocioBlog](http://github.com/AtrocioBlog) - http://www.atrocio.com/clumsymeow
+- **Clumsy Meow** by [@AtrocioBlog](http://github.com/mvivirito) - http://www.atrocio.com/clumsymeow
 - **Campaja 404 page** - http://campanja.com/404/ (Wait 10 seconds before the game start)
 - **Clumsy Marlet** by [@amedeedaboville](http://github.com/amedeedaboville) - http://amedeedaboville.github.io/clumsy-martlet/
 - **Flappy Flamant** by [@leliondoc](http://github.com/leliondoc) - http://gruissan-mediterranee dot com/flappyflamant/
