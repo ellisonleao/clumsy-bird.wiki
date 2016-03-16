@@ -9,7 +9,7 @@ Games
 - **BurguerFest** by [@PanManAms](http://github.com/panmanams) - http://burgerfest.nl
 - **Flappy Tom**  by [@jeshuamaxey](http://github.com/jeshuamaxey) - http://votetom.in/flappy-tom
 - **Clippy Jam** by [@jkeatinco](http://github.com/jkeatinco) - http://jkeatinco.github.io/
-- **Ducky momo** by [@codex8](http://github.com/codex8) - https://ilmtechlab.com/DuckyMomo/
+- **Ducky momo** by [@codex8](http://github.com/codex8) - http://duckymomo.moviesbox.co/
 - **Derpy Duck** by [@EmmettTan](http://github.com/emmettTan) and [@TheOneAmir](http://github.com/theoneamir) - http://ahdavies.github.io/Derpy-Duck/
 - **Dopply Bird** by [@wrakky](http://github.com/wrakky) - https://wrakky.github.io/dopply-bird/
 - **Flippy Cat** by [@t4nuj](http://github.com/t4nuj) - https://t4nuj.github.io/clumsy-bird
