@@ -5,7 +5,7 @@ Games
 - **Clumsy Marlet** by [@amedeedaboville](http://github.com/amedeedaboville) - http://amedeedaboville.github.io/clumsy-martlet/
 - **Flappy Flamant** by [@leliondoc](http://github.com/leliondoc) - http://gruissan-mediterranee dot com/flappyflamant/
 - **Hungry Willbo** by [@dougdiehnelt](http://github.com/dougdiehnelt), [@ferentchak](http://github.com/ferentchak) [@willklein](http://github.com/willklein) and [@city41](http://github.com/city41) - http://hungrywillbo.com/
-- ~~**Flappy Dragon** by [@sunzhuoshi](http://github.com/sunzhuoshi) - http://flappydragon.net~~
+- **Flappy Dragon** by [@sunzhuoshi](http://github.com/sunzhuoshi) - https://sunzhuoshi.github.io/clumsy-bird
 - **BurguerFest** by [@PanMan](http://github.com/panman) - http://burgerfest.nl
 - **Flappy Tom**  by [@jeshuamaxey](http://github.com/jeshuamaxey) - http://votetom.in/flappy-tom
 - **Clippy Jam** by [@jkeatinco](http://github.com/jkeatinco) - http://jkeatinco.github.io/
